@@ -19,6 +19,10 @@ Keep the same translation keys in `en.json` and `ru.json`. When adding a project
 
 Open `#projects/valstore` or `#technologies/databases` to test a direct link. Use Back and Forward to check that the selection follows the URL.
 
+## Configuration
+
+[config/](../config/) contains the Vite and Playwright settings. The npm scripts select the appropriate configuration. Clang reads its settings from [wasm/](../wasm/).
+
 ## Run checks
 
 ```sh

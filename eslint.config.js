@@ -25,7 +25,7 @@ export default [
     },
   },
   {
-    files: ["src/**/*.{ts,tsx}", "tests/**/*.ts", "*.config.ts"],
+    files: ["src/**/*.{ts,tsx}", "tests/**/*.ts", "config/**/*.ts"],
     languageOptions: { parserOptions: { projectService: true } },
     rules: {
       "@typescript-eslint/no-floating-promises": "error",

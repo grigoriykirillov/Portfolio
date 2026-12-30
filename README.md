@@ -1,6 +1,6 @@
 <div align="center">
 
-# George Kirillov — Portfolio
+# Portfolio
 
 ![React](https://img.shields.io/badge/React-19-087EA4?style=flat-square&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -10,7 +10,7 @@
 
 </div>
 
-George Kirillov’s portfolio presents his software projects, teaching experience, education, and technical skills in English and Russian. Interactive examples show how to search for nearby cafés with [ValStore](https://github.com/grigoriykirillov/ValStore) and how [CircularBuffer](https://github.com/grigoriykirillov/CircularBuffer) limits undo history.
+Portfolio is a bilingual website built with React, TypeScript, and Vite. It includes interactive project demos and a circular buffer that runs in the browser using WebAssembly. The site can be hosted on any static web server.
 
 ## Quick start
 

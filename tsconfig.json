@@ -11,5 +11,5 @@
     "types": ["vite/client"],
     "noUnusedLocals": true
   },
-  "include": ["src", "tests", "*.ts"]
+  "include": ["src", "tests", "config"]
 }
