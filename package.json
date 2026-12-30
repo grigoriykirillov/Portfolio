@@ -20,7 +20,7 @@
     "check": "npm run format:check && npm run lint && npm test && npm run build && node --test tests/build/build.check.mjs"
   },
   "dependencies": {
-    "@fontsource/open-sans": "5.3.0",
+    "@fontsource/open-sans": "6.0.1",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
