@@ -1,0 +1,176 @@
+.browser {
+  display: grid;
+  grid-template-columns: minmax(350px, 1fr) minmax(0, 1fr);
+  gap: 7%;
+  align-items: start;
+}
+.graph button {
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font: 14px/1.4 var(--mono);
+  max-width: 34%;
+  min-width: 56px;
+  min-height: 46px;
+  text-wrap: balance;
+  padding: 10px 7px;
+  overflow-wrap: anywhere;
+  width: max-content;
+}
+.graph button:hover {
+  box-shadow: 0 0 0 4px var(--grid);
+  border-color: var(--ink);
+}
+.graph path {
+  transition:
+    stroke 0.25s,
+    stroke-width 0.25s;
+}
+.graph button[aria-pressed="true"] {
+  background: var(--accent);
+  color: #171717;
+}
+.matches {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  font: 14px/1.7 var(--mono);
+  gap: 18px;
+  margin-top: 12px;
+}
+
+@media (max-width: 850px) {
+  .browser {
+    grid-template-columns: 100%;
+    gap: 30px;
+  }
+}
+.matches a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 3px;
+}
+.matches a:hover {
+  border-color: var(--accent);
+}
+.fields {
+  margin: 18px 0;
+}
+.fields div {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+.fields dt {
+  font-weight: 600;
+  line-height: 1.45;
+}
+.fields dd {
+  margin: 5px 0 0;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.graph {
+  position: relative;
+  height: clamp(350px, 32vw, 430px);
+  background: radial-gradient(var(--line) 1px, transparent 1px) center/16px 16px;
+  max-width: 640px;
+  width: 100%;
+  margin: auto;
+}
+.graph svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+.graph button[data-linked="true"] {
+  border-color: var(--accent);
+}
+.topic h3 {
+  font-size: 24px;
+}
+.related {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.related button {
+  font: 14px/1.5 var(--mono);
+  color: var(--muted);
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 0;
+  text-align: left;
+  border-top: 1px solid var(--line);
+}
+.related button span {
+  color: var(--accent-text);
+}
+.related button:hover {
+  color: var(--accent-text);
+}
+@media (max-width: 550px) {
+  .graph button {
+    font-size: 12px;
+  }
+}
+.switcher {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+}
+.switcher button {
+  color: var(--muted);
+  padding: 10px 0 14px;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+}
+.switcher button[aria-pressed="true"],
+.switcher button:hover {
+  color: var(--ink);
+  border-color: var(--accent);
+}
+.plans .fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 6%;
+}
+.plans .fields div {
+  border: 0;
+  padding: 8px 0 12px 20px;
+  border-left: 2px solid var(--accent);
+}
+.plans dt {
+  font-size: clamp(18px, 2vw, 26px);
+}
+.plans p {
+  margin-top: 36px;
+  font-size: 16px;
+}
+.plans strong {
+  color: var(--ink);
+  font: 18px var(--mono);
+  padding: 5px 10px;
+  border: 1px dashed var(--muted);
+  border-radius: 6px;
+  margin-left: 6px;
+}
+@media (max-width: 850px) {
+  .plans .fields {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
+@media (max-width: 460px) {
+  .graph button {
+    font-size: clamp(10px, 3vw, 13px);
+    padding: 8px 3px;
+    max-width: 36%;
+  }
+}

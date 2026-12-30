@@ -1,0 +1,190 @@
+{
+  "app": {
+    "aboutMe": "About me",
+    "experience": "Experience",
+    "projects": "Projects",
+    "technologies": "Technologies",
+    "sectionError": "This section could not be displayed.",
+    "home": "Home",
+    "name": "George Kirillov"
+  },
+  "header": {
+    "home": "Home",
+    "cv": "CV",
+    "cvNote": "PDF coming soon",
+    "switchLanguage": "Switch language",
+    "switchTheme": "Switch theme"
+  },
+  "notFound": {
+    "binarySearch": "Binary search",
+    "pageNotFound": "Page not found",
+    "home": "Home",
+    "replay": "Replay"
+  },
+  "home": {
+    "portfolio": "Portfolio",
+    "name": "George Kirillov",
+    "introduction": "Explore my projects, see how they work and try interactive examples. You’ll also find my experience, education and the technologies I work with.",
+    "viewProjects": "View projects"
+  },
+  "ring": {
+    "circularBufferDiagram": "Circular buffer diagram",
+    "playAnimation": "Play animation",
+    "pauseAnimation": "Pause animation",
+    "circularBuffer": "Circular buffer",
+    "reset": "Reset"
+  },
+  "profile": {
+    "education": "Education",
+    "university": "ITMO University",
+    "program": "Faculty of Information Technologies and Programming · Software Engineering",
+    "dates": "September 2025 — present",
+    "year": "Second year · Group M3208",
+    "graduation": "Expected graduation in 2029",
+    "languages": "Languages",
+    "proficiency": "Russian · English (B2)",
+    "conferences": "Conferences",
+    "attendee": "Attendee",
+    "interests": "Interests",
+    "focus": "Backend development and machine learning",
+    "otherInterests": "Also PostgreSQL, Dota and touching grass...",
+    "name": "George Kirillov",
+    "city": "Saint Petersburg, Russia",
+    "memoryMap": "Memory map"
+  },
+  "contacts": {
+    "email": "Email",
+    "contacts": "Contacts"
+  },
+  "experience": {
+    "university": "ITMO University",
+    "courses": "Algorithms and Data Structures · Discrete Mathematics",
+    "teaching": "Lead classes and guide students through challenging topics.",
+    "assessment": "Contribute to study guides, write tests and grade student work.",
+    "present": "present",
+    "responsibilities": "Responsibilities",
+    "role": "Teaching assistant and mentor"
+  },
+  "projects": {
+    "implementation": "Implementation",
+    "features": "Features",
+    "interactiveExample": "Interactive example"
+  },
+  "projectTable": {
+    "databases": "Databases",
+    "libraries": "Libraries",
+    "category": "Category",
+    "language": "Language",
+    "resetFilters": "Reset filters",
+    "all": "All"
+  },
+  "descriptions": {
+    "valstore": {
+      "overview": "ValStore is a cross-platform, in-memory key–value database for C++ applications. It can cache sessions, queue jobs and index locations for proximity searches.",
+      "design": "The same command interface works inside a C++ process and over TCP. An embedded database handles local requests directly. A standalone server lets clients share data. In both modes, data lasts until the process exits.",
+      "features": "Set a lifetime for session keys with EXPIRE, use lists as queues or keep unique values in sets. GEOSEARCH finds places within a radius and can return just the closest matches. GEOSEARCHSTORE saves the result under another key."
+    },
+    "circular-buffer": {
+      "overview": "CircularBuffer is a header-only C++17 library for storing a sequence of values in a ring. It can keep the last few sensor readings or retain every reading from an entire session.",
+      "design": "The container reuses slots as its ends wrap around. Random-access iterators follow the logical sequence across the wrap point, so std::sort works directly on the buffer. The library supports move-only types and custom allocators.",
+      "features": "The capacity policy is a template parameter. In fixed mode, inserting into a full buffer evicts the opposite end in O(1). In growing mode, the buffer doubles its capacity and retains all entries. Removing an item from either end takes O(1) in both modes."
+    }
+  },
+  "geoSearch": {
+    "instructions": "Change the search radius to see which cafés are in range, ordered from nearest to farthest.",
+    "radius": "Radius",
+    "matches": "Matches",
+    "meters": "m"
+  },
+  "pixelHistory": {
+    "instructions": "Toggle five pixels, then try to undo every change. The buffer keeps only the last four states.",
+    "pixel": "Pixel",
+    "state": "State",
+    "undo": "Undo",
+    "clear": "Clear"
+  },
+  "technologies": {
+    "skills": "Skills",
+    "learningPlans": "Learning plans",
+    "topics": "Topics",
+    "oop": "OOP",
+    "backendDevelopment": "Backend development",
+    "concurrency": "Concurrency",
+    "asyncProgramming": "Asynchronous programming and multithreading",
+    "messaging": "Messaging",
+    "infrastructure": "Infrastructure",
+    "alsoConsidering": "Also considering"
+  },
+  "topicDetails": [
+    {
+      "label": "C++",
+      "title": "Modern C++",
+      "fields": [
+        ["Standards and libraries", "C++11 – C++23 · STL"],
+        ["Testing and benchmarks", "Google Test · Google Benchmark"],
+        ["Familiar with", "Boost, multithreading and OpenMP."]
+      ]
+    },
+    {
+      "label": "C#",
+      "title": "C#",
+      "fields": [
+        ["Language and libraries", "C# · LINQ"],
+        ["Testing", "xUnit"]
+      ]
+    },
+    {
+      "label": "Databases",
+      "title": "Databases",
+      "fields": [
+        [
+          "Primary focus",
+          "SQL and PostgreSQL, including PostgreSQL internals."
+        ],
+        ["Other databases", "MongoDB · ArangoDB · Redis"],
+        [
+          "Data modeling",
+          "Model selection, normalization and denormalization."
+        ],
+        [
+          "Familiar with",
+          "Distributed databases, database security and Apache Cassandra architecture."
+        ]
+      ]
+    },
+    {
+      "label": "Hardware",
+      "title": "Computer architecture",
+      "fields": [
+        [
+          "Processors and memory",
+          "CPU and GPU architecture, pipelines, RAM types, UMA and NUMA, caches and coherence protocols."
+        ],
+        ["Low-level development", "Verilog · Assembly · ELF · Basic C"],
+        [
+          "Projects",
+          "Cache simulator written in Verilog using Icarus Verilog, with LRU and bpLRU replacement policies. RISC-V disassembler for RV32I and RV32M."
+        ]
+      ]
+    },
+    {
+      "label": "Software design",
+      "title": "Software design",
+      "fields": [
+        ["Object-oriented design", "SOLID · GRASP · Design patterns"],
+        [
+          "Application architecture",
+          "Three-tier, hexagonal, onion and clean architectures."
+        ]
+      ]
+    },
+    {
+      "label": "Tools",
+      "title": "Development tools",
+      "fields": [
+        ["Development and builds", "Git · CMake"],
+        ["Digital logic", "Logisim Evolution"]
+      ]
+    }
+  ]
+}

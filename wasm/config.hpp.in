@@ -1,0 +1,4 @@
+#pragma once
+constexpr unsigned capacity = @capacity@;
+constexpr unsigned initialHead = @head@;
+static_assert(capacity > initialHead);

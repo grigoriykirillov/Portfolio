@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="author" content="George Kirillov" />
+    <title>George Kirillov — Portfolio</title>
+    <meta
+      name="description"
+      content="Explore George Kirillov’s software projects through interactive examples, and learn about his experience, education and technical skills."
+    />
+    <meta property="og:site_name" content="George Kirillov" />
+    <meta property="og:title" content="George Kirillov — Portfolio" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Explore George Kirillov’s software projects through interactive examples, and learn about his experience, education and technical skills."
+    />
+  </head>
+  <body style="margin: 0">
+    <div id="root"></div>
+    <main id="static" lang="en">
+      <h1>George Kirillov</h1>
+      <p>
+        Software Engineering student and teaching assistant at ITMO University
+        in Saint Petersburg. I teach algorithms, data structures and discrete
+        mathematics.
+      </p>
+      <h2>Selected projects</h2>
+      <p>
+        <a href="https://github.com/grigoriykirillov/ValStore">ValStore</a> · An
+        in-memory key–value database in C++23 with a TCP server and geospatial
+        queries.
+      </p>
+      <p>
+        <a href="https://github.com/grigoriykirillov/CircularBuffer"
+          >CircularBuffer</a
+        >
+        · A C++17 library with fixed and growing circular buffers.
+      </p>
+      <h2>Contact</h2>
+      <p>
+        <a href="mailto:grigoriykirill@gmail.com">grigoriykirill@gmail.com</a> ·
+        <a href="https://t.me/veImut">Telegram</a> ·
+        <a href="https://github.com/grigoriykirillov">GitHub</a>
+      </p>
+    </main>
+    <style>
+      #root:not(:empty) + #static {
+        display: none;
+      }
+      #static {
+        max-width: 680px;
+        margin: 8vh auto;
+        padding: 0 6%;
+        font:
+          17px/1.6 system-ui,
+          sans-serif;
+      }
+      #static h2 {
+        font-size: 24px;
+        margin: 1.5em 0 0.4em;
+      }
+      #static a {
+        color: inherit;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+    </style>
+    <script type="module" src="./src/main.tsx"></script>
+  </body>
+</html>

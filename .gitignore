@@ -1,0 +1,36 @@
+# Dependencies and tool caches
+node_modules/
+.vite/
+.vite-temp/
+.vitest-cache/
+.eslintcache
+*.tsbuildinfo
+.zig-cache/
+
+# Site build and standalone preview
+/dist/
+/preview.html
+
+# CMake and C++ build outputs (keep ring.wasm in source control)
+/wasm/build/
+/wasm/cmake-build-*/
+CMakeUserPresets.json
+*.o
+*.obj
+
+# Tests, coverage and logs
+/test-results/
+/playwright-report/
+/blob-report/
+/coverage/
+*.log
+
+# Local settings, secrets and backups
+.env
+.env.*
+!.env.example
+/backups/
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db

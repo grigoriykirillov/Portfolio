@@ -1,0 +1,9 @@
+Checks: >
+  -*,
+  clang-analyzer-*,
+  bugprone-*,
+  performance-*,
+  readability-braces-around-statements,
+  modernize-use-nullptr
+WarningsAsErrors: "*"
+FormatStyle: file
