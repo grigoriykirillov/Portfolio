@@ -26,7 +26,12 @@ export default [
   },
   {
     files: ["src/**/*.{ts,tsx}", "tests/**/*.ts", "config/**/*.ts"],
-    languageOptions: { parserOptions: { projectService: true } },
+    languageOptions: {
+      parserOptions: {
+        projectService: true,
+        tsconfigRootDir: import.meta.dirname + "/..",
+      },
+    },
     rules: {
       "@typescript-eslint/no-floating-promises": "error",
       "@typescript-eslint/no-misused-promises": "error",

@@ -21,7 +21,16 @@ Open `#projects/valstore` or `#technologies/databases` to test a direct link. Us
 
 ## Configuration
 
-[config/](../config/) contains the Vite and Playwright settings. The npm scripts select the appropriate configuration. Clang reads its settings from [wasm/](../wasm/).
+[config/](../config/) contains the ESLint, Prettier, Vite, and Playwright settings. Use the npm scripts from the repository root. Prettier resolves its configuration through `package.json`. TypeScript uses `tsconfig.json` in the root. Clang reads its settings from [wasm/](../wasm/).
+
+For VS Code, add these workspace settings to `.vscode/settings.json`.
+
+```json
+{
+  "eslint.options": { "overrideConfigFile": "config/eslint.config.js" },
+  "prettier.ignorePath": "config/prettierignore"
+}
+```
 
 ## Run checks
 
