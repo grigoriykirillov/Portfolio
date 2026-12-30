@@ -2,6 +2,7 @@
 
 # Portfolio
 
+[![CI](https://github.com/grigoriykirillov/Portfolio/actions/workflows/portfolio.yml/badge.svg?branch=main)](https://github.com/grigoriykirillov/Portfolio/actions/workflows/portfolio.yml)
 ![React](https://img.shields.io/badge/React-19-087EA4?style=flat-square&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/build-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
